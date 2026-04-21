@@ -1,0 +1,33 @@
+<component name="libraryTable">
+  <library name="mysql-connector-java-8.0.26">
+    <ANNOTATIONS>
+      <root url="jar://$USER_HOME$/Downloads/mysql-connector-java-8.0.26.jar!/" />
+    </ANNOTATIONS>
+    <CLASSES>
+      <root url="jar://$USER_HOME$/Downloads/mysql-connector-java-8.0.26.jar!/" />
+      <root url="file://$USER_HOME$/Downloads/mysql-connector-j-9.6.0/mysql-connector-j-9.6.0" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$USER_HOME$/Downloads/mysql-connector-java-8.0.26.jar!/" />
+    </JAVADOC>
+    <NATIVE>
+      <root url="jar://$USER_HOME$/Downloads/mysql-connector-java-8.0.26.jar!/" />
+    </NATIVE>
+    <SOURCES>
+      <root url="jar://$USER_HOME$/Downloads/mysql-connector-java-8.0.26.jar!/" />
+      <root url="file://$USER_HOME$/Downloads/mysql-connector-j-9.6.0/mysql-connector-j-9.6.0/src/build/java" />
+      <root url="file://$USER_HOME$/Downloads/mysql-connector-j-9.6.0/mysql-connector-j-9.6.0/src/demo/java" />
+      <root url="file://$USER_HOME$/Downloads/mysql-connector-j-9.6.0/mysql-connector-j-9.6.0/src/generated/java" />
+      <root url="file://$USER_HOME$/Downloads/mysql-connector-j-9.6.0/mysql-connector-j-9.6.0/src/legacy/java" />
+      <root url="file://$USER_HOME$/Downloads/mysql-connector-j-9.6.0/mysql-connector-j-9.6.0/src/main/core-api/java" />
+      <root url="file://$USER_HOME$/Downloads/mysql-connector-j-9.6.0/mysql-connector-j-9.6.0/src/main/core-impl/java" />
+      <root url="file://$USER_HOME$/Downloads/mysql-connector-j-9.6.0/mysql-connector-j-9.6.0/src/main/protocol-impl/java" />
+      <root url="file://$USER_HOME$/Downloads/mysql-connector-j-9.6.0/mysql-connector-j-9.6.0/src/main/user-api/java" />
+      <root url="file://$USER_HOME$/Downloads/mysql-connector-j-9.6.0/mysql-connector-j-9.6.0/src/main/user-impl/java" />
+      <root url="file://$USER_HOME$/Downloads/mysql-connector-j-9.6.0/mysql-connector-j-9.6.0/src/test/java" />
+    </SOURCES>
+    <jarDirectory url="file://$USER_HOME$/Downloads/mysql-connector-j-9.6.0/mysql-connector-j-9.6.0" recursive="false" />
+    <jarDirectory url="jar://$USER_HOME$/Downloads/mysql-connector-java-8.0.26.jar!/" recursive="false" />
+    <jarDirectory url="jar://$USER_HOME$/Downloads/mysql-connector-java-8.0.26.jar!/" recursive="false" type="SOURCES" />
+  </library>
+</component>
